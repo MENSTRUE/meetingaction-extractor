@@ -1,4 +1,4 @@
-# MeetingAction Extractor Studio — Day 69/100
+﻿# MeetingAction Extractor Studio — Day 69/100
 
 [![Day](https://img.shields.io/badge/100%20Days%20of%20Projects-Day%2069-10b981?style=flat-square)](#)
 [![Champion](https://img.shields.io/badge/Champion-SVD%2BMLP%20ONNX%20CPU-38bdf8?style=flat-square)](models/README.md)
@@ -101,8 +101,8 @@ Folder `datasets/` **sengaja tidak disimpan di Git** sesuai *Fixed Standard*. Da
 
 | File di Kaggle | Sumber Hulu Asli (URL) | Peran dalam Eksperimen | Lisensi Hulu |
 | :--- | :--- | :--- | :--- |
-| `meeting_notes_ami_{train,validation,test}.csv` | Berbasis [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) | **Korpus Training/Val/Test Utama:** kalimat rapat AMI beranotasi zona (`action_item`, `decision`, `discussion`) | CC BY 4.0 (AMI base); tautan mirror HF turunan spesifik *belum terverifikasi* |
-| `meeting_notes_synthetic_{train,validation,test}.csv` | Korpus sintetis catatan rapat terstruktur *(tautan mirror HF spesifik belum terverifikasi secara publik)* | **Korpus Training/Val/Test Utama:** catatan rapat sintetis dengan anotasi zona & *deadline spans* | *Belum terverifikasi* (dicatat transparan di `experiment_config.json`) |
+| `meeting_notes_ami_{train,validation,test}.csv` | [Jvachier/meeting-notes-extractive-v1](https://huggingface.co/datasets/Jvachier/meeting-notes-extractive-v1) (berbasis [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/)) | **Korpus Training/Val/Test Utama:** kalimat rapat AMI beranotasi zona (`action_item`, `decision`, `discussion`) | CC-BY-4.0 |
+| `meeting_notes_synthetic_{train,validation,test}.csv` | [Jvachier/meeting-notes-extractive-v1](https://huggingface.co/datasets/Jvachier/meeting-notes-extractive-v1) (subset sintetis) | **Korpus Training/Val/Test Utama:** catatan rapat sintetis dengan anotasi zona & *deadline spans* | CC-BY-4.0 |
 | `dialogsum_{train,validation,test}.csv` | [knkarthick/dialogsum](https://huggingface.co/datasets/knkarthick/dialogsum) | **Sumber Sekunder Teraudit:** tercatat di `reports/auxiliary_sources_audit.json`, tidak dipakai pada split utama | Periksa kartu dataset HF |
 | `meetingbank_{train,validation,test}.csv` | [huuuyeah/meetingbank](https://huggingface.co/datasets/huuuyeah/meetingbank) | **Sumber Sekunder Teraudit:** tercatat di `reports/auxiliary_sources_audit.json`, tidak dipakai pada split utama | Periksa kartu dataset HF |
 
@@ -299,7 +299,8 @@ Set-Location "D:\porto\100 day\day 69"
 ## 16. Lisensi, Atribusi & Referensi
 
 * **Lisensi Kode:** [MIT License](LICENSE) — © 2026 Wafa Bila Syaefurokhman.
-* **Atribusi Dataset Pihak Ketiga:** AMI Meeting Corpus (`https://groups.inf.ed.ac.uk/ami/corpus/`), DialogSum (`knkarthick/dialogsum`), MeetingBank (`huuuyeah/meetingbank`), serta korpus sintetis catatan rapat (lisensi turunan belum terverifikasi).
+* **Atribusi Dataset Pihak Ketiga:** AMI Meeting Corpus (`https://groups.inf.ed.ac.uk/ami/corpus/`), DialogSum (`knkarthick/dialogsum`), MeetingBank (`huuuyeah/meetingbank`), serta [Jvachier/meeting-notes-extractive-v1](https://huggingface.co/datasets/Jvachier/meeting-notes-extractive-v1) (CC-BY-4.0).
 * **Dokumentasi Tambahan:**
   * [docs/README.md](docs/README.md) · [docs/id/README.md](docs/id/README.md) · [docs/en/README.md](docs/en/README.md)
   * [backend/README.md](backend/README.md) · [frontend/README.md](frontend/README.md) · [models/README.md](models/README.md) · [reports/README.md](reports/README.md) · [assets/README.md](assets/README.md) · [notebooks/README.md](notebooks/README.md) · [scripts/README.md](scripts/README.md)
+
