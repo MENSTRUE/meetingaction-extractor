@@ -1,0 +1,26 @@
+note_id,speaker,raw_text,label,file_source,predicted,confidence
+syn-01153,Huda,"Thanks for flagging that, Eleni.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00909,Agnieszka,"Thanks for flagging that, Lotte.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00194,Léa,"Thanks for flagging that, Maja.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00097,Fiona,"Thanks for flagging that, Pooja.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-01105,Ingrid,"Thanks for flagging that, Lerato.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00749,Reza,"Thanks for flagging that, Priya.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00637,Yasmin,"Thanks for flagging that, Margaux.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00816,Xin,"Thanks for flagging that, Aaliyah.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00737,Caleb,"Thanks for flagging that, Wouter.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-01049,Ngoc,"Thanks for flagging that, Divya.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00060,Talia,"Thanks for flagging that, Maya.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00151,Tuan,"Thanks for flagging that, Ori.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-00487,Stefan,"Thanks for flagging that, Antoine.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-01092,Kofi,"Thanks for flagging that, Jericho.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+syn-01035,George,"Thanks for flagging that, Yannis.",action_item,meeting_notes_synthetic_test.csv,other,1.0
+hn-00098,Patrick,"Thanks for flagging that, Nattaya.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+syn-00158,Kwame,"Thanks for flagging that, Leon.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+syn-00303,Lucía,"Thanks for flagging that, Annika.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+syn-00024,Ibrahim,"Thanks for flagging that, Arjun.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+hn-00209,Alma,"Thanks for flagging that, Noah.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+syn-01145,Zofia,"Thanks for flagging that, Carlos.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+syn-00322,Nadeesha,"Thanks for flagging that, Nikos.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+syn-00040,Aaliyah,"Thanks for flagging that, Karim.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+hn-00248,Ziad,"Thanks for flagging that, Ilaria.",action_item,meeting_notes_synthetic_test.csv,other,0.9999999
+ES2014a,A,"That's true,",decision,meeting_notes_ami_test.csv,other,0.9999999

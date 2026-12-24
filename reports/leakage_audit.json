@@ -1,0 +1,22 @@
+{
+  "split_strategy": "Official meeting note_id splits + cross-split MD5 deduplication",
+  "raw_counts": {
+    "train": 15444,
+    "val": 8532,
+    "test": 8519
+  },
+  "clean_unique_counts": {
+    "train": 8342,
+    "val": 4389,
+    "test": 4860
+  },
+  "unique_meetings": {
+    "train": 471,
+    "val": 190,
+    "test": 190
+  },
+  "duplicates_removed": 14904,
+  "cross_split_md5_overlap": 0,
+  "cross_split_meeting_overlap": 0,
+  "verified_disjoint": true
+}

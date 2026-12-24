@@ -1,0 +1,4 @@
+zone_label,precision,recall,f1,support
+other,0.848834,0.847037,0.847935,3308
+decision,0.158163,0.287926,0.204171,323
+action_item,0.943357,0.745321,0.832727,1229

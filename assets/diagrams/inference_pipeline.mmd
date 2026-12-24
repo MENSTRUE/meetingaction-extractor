@@ -1,0 +1,5 @@
+flowchart LR
+  A[Meeting Transcript Lines] --> B[Speaker & Sentence Splitter + TF-IDF 25k]
+  B --> C[ONNX Runtime CPU: meeting_action_extractor.onnx]
+  C --> D[Zone: ACTION_ITEM / DECISION / OTHER]
+  D --> E[Rule Span Extractor: Owner + Deadline + Checklist Export]

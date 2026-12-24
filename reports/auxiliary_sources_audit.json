@@ -1,0 +1,203 @@
+{
+  "data_dir": "/kaggle/input/datasets/wafabila/day-69-dataset/day69_meetingaction_extractor",
+  "files": [
+    {
+      "file": "dialogsum_test.csv",
+      "size_bytes": 1354648,
+      "columns": [
+        "id",
+        "dialogue",
+        "summary",
+        "topic"
+      ]
+    },
+    {
+      "file": "dialogsum_train.csv",
+      "size_bytes": 11333935,
+      "columns": [
+        "id",
+        "dialogue",
+        "summary",
+        "topic"
+      ]
+    },
+    {
+      "file": "dialogsum_validation.csv",
+      "size_bytes": 442436,
+      "columns": [
+        "id",
+        "dialogue",
+        "summary",
+        "topic"
+      ]
+    },
+    {
+      "file": "meeting_notes_ami_test.csv",
+      "size_bytes": 2338750,
+      "columns": [
+        "note_id",
+        "source",
+        "meeting_type",
+        "domain",
+        "split",
+        "sentence_id",
+        "speaker",
+        "sentence_text",
+        "sentence_text_asr",
+        "importance",
+        "confidence",
+        "zone",
+        "segment_id",
+        "family_id",
+        "hard_negative",
+        "token_count",
+        "spans"
+      ]
+    },
+    {
+      "file": "meeting_notes_ami_train.csv",
+      "size_bytes": 2942659,
+      "columns": [
+        "note_id",
+        "source",
+        "meeting_type",
+        "domain",
+        "split",
+        "sentence_id",
+        "speaker",
+        "sentence_text",
+        "sentence_text_asr",
+        "importance",
+        "confidence",
+        "zone",
+        "segment_id",
+        "family_id",
+        "hard_negative",
+        "token_count",
+        "spans"
+      ]
+    },
+    {
+      "file": "meeting_notes_ami_validation.csv",
+      "size_bytes": 2421309,
+      "columns": [
+        "note_id",
+        "source",
+        "meeting_type",
+        "domain",
+        "split",
+        "sentence_id",
+        "speaker",
+        "sentence_text",
+        "sentence_text_asr",
+        "importance",
+        "confidence",
+        "zone",
+        "segment_id",
+        "family_id",
+        "hard_negative",
+        "token_count",
+        "spans"
+      ]
+    },
+    {
+      "file": "meeting_notes_synthetic_test.csv",
+      "size_bytes": 3224870,
+      "columns": [
+        "note_id",
+        "source",
+        "meeting_type",
+        "domain",
+        "split",
+        "sentence_id",
+        "speaker",
+        "sentence_text",
+        "sentence_text_asr",
+        "importance",
+        "confidence",
+        "zone",
+        "segment_id",
+        "family_id",
+        "hard_negative",
+        "token_count",
+        "spans"
+      ]
+    },
+    {
+      "file": "meeting_notes_synthetic_train.csv",
+      "size_bytes": 4120436,
+      "columns": [
+        "note_id",
+        "source",
+        "meeting_type",
+        "domain",
+        "split",
+        "sentence_id",
+        "speaker",
+        "sentence_text",
+        "sentence_text_asr",
+        "importance",
+        "confidence",
+        "zone",
+        "segment_id",
+        "family_id",
+        "hard_negative",
+        "token_count",
+        "spans"
+      ]
+    },
+    {
+      "file": "meeting_notes_synthetic_validation.csv",
+      "size_bytes": 3309157,
+      "columns": [
+        "note_id",
+        "source",
+        "meeting_type",
+        "domain",
+        "split",
+        "sentence_id",
+        "speaker",
+        "sentence_text",
+        "sentence_text_asr",
+        "importance",
+        "confidence",
+        "zone",
+        "segment_id",
+        "family_id",
+        "hard_negative",
+        "token_count",
+        "spans"
+      ]
+    },
+    {
+      "file": "meetingbank_test.csv",
+      "size_bytes": 13353827,
+      "columns": [
+        "summary",
+        "uid",
+        "id",
+        "transcript"
+      ]
+    },
+    {
+      "file": "meetingbank_train.csv",
+      "size_bytes": 88164796,
+      "columns": [
+        "summary",
+        "uid",
+        "id",
+        "transcript"
+      ]
+    },
+    {
+      "file": "meetingbank_validation.csv",
+      "size_bytes": 13132655,
+      "columns": [
+        "summary",
+        "uid",
+        "id",
+        "transcript"
+      ]
+    }
+  ]
+}

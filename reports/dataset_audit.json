@@ -1,0 +1,21 @@
+{
+  "total_clean_unique_sentences": 17591,
+  "classes": [
+    "other",
+    "decision",
+    "action_item"
+  ],
+  "class_totals": {
+    "other": 12951,
+    "decision": 998,
+    "action_item": 3642
+  },
+  "sources_used": [
+    "meeting_notes_ami_test.csv",
+    "meeting_notes_ami_train.csv",
+    "meeting_notes_ami_validation.csv",
+    "meeting_notes_synthetic_test.csv",
+    "meeting_notes_synthetic_train.csv",
+    "meeting_notes_synthetic_validation.csv"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "project": "Day 69 - MeetingAction Extractor",
+  "champion_model": "svd_mlp_pytorch",
+  "classes": [
+    "other",
+    "decision",
+    "action_item"
+  ],
+  "tfidf_dim": 9630,
+  "svd_dim": 192,
+  "onnx_validation": {
+    "onnx_file": "meeting_action_extractor.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "svd_features",
+    "max_abs_diff": 2.384185791015625e-07,
+    "passed": true,
+    "median_ms_cpu": 0.0203
+  },
+  "test_metrics": {
+    "macro_f1": 0.6282777159038798,
+    "balanced_acc": 0.6267615269971175,
+    "accuracy": 0.7841563786008231
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "selection_metric": "macro_f1",
+  "tie_breaker": "balanced_acc",
+  "champion_model": "svd_mlp_pytorch",
+  "val_macro_f1": 0.662841268875738,
+  "val_balanced_acc": 0.686355101923747,
+  "val_accuracy": 0.8204602415128731
+}

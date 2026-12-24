@@ -1,0 +1,35 @@
+{
+  "project": "Day 69 - MeetingAction Extractor",
+  "task": "3class_sentence_zone_classification",
+  "seed": 42,
+  "smoke_test": false,
+  "device": "cuda",
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "data_dir": "/kaggle/input/datasets/wafabila/day-69-dataset/day69_meetingaction_extractor",
+  "upstream_sources": {
+    "ami_meeting_corpus_base": "https://groups.inf.ed.ac.uk/ami/corpus/",
+    "dialogsum": "https://huggingface.co/datasets/knkarthick/dialogsum",
+    "meetingbank": "https://huggingface.co/datasets/huuuyeah/meetingbank",
+    "meeting_notes_synthetic": "Structured synthetic meeting-notes corpus (exact HF mirror pending confirmation)"
+  },
+  "classes": [
+    "other",
+    "decision",
+    "action_item"
+  ],
+  "max_other_per_split": {
+    "train": 10000,
+    "val": 5000,
+    "test": 5000
+  },
+  "tfidf_max_features": 25000,
+  "tfidf_ngram_range": [
+    1,
+    2
+  ],
+  "svd_components": 192,
+  "mlp_epochs": 18,
+  "mlp_batch_size": 128,
+  "mlp_lr": 0.0015
+}

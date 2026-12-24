@@ -1,0 +1,35 @@
+{
+  "champion_model": "svd_mlp_pytorch",
+  "n_test": 4860,
+  "test_metrics": {
+    "macro_f1": 0.6282777159038798,
+    "balanced_acc": 0.6267615269971175,
+    "accuracy": 0.7841563786008231
+  },
+  "macro_f1_ci95": [
+    0.614026,
+    0.642773
+  ],
+  "confusion_matrix": [
+    [
+      2802,
+      453,
+      53
+    ],
+    [
+      228,
+      93,
+      2
+    ],
+    [
+      271,
+      42,
+      916
+    ]
+  ],
+  "classes": [
+    "other",
+    "decision",
+    "action_item"
+  ]
+}
